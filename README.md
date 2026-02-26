@@ -1,8 +1,6 @@
 ### Hi, I'm Manuel
 
-Full-time SE, part-time 
-
-I like to build, lately focused on Google Workspace add-ons.
+I like to build stuff.
 
 - Currently building [ShipAddons](https://www.shipaddons.com) — a production-ready boilerplate for shipping Google Workspace add-ons fast
 - Writing about add-on development, OAuth, and the Google Marketplace on the [ShipAddons blog](https://www.shipaddons.com/blog)
